@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.workers.g7rgjskkw6.heartwood-agentscan/heartwood-agentscan",
+  "title": "agent-scan",
+  "description": "Scan agent files and skills for prompt injection, install rot and supply-chain risk. Read-only.",
+  "repository": {
+    "url": "https://github.com/heart100313-glitch/agent-scan",
+    "source": "github"
+  },
+  "version": "1.6.6",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://heartwood-agentscan.g7rgjskkw6.workers.dev/mcp"
+    }
+  ]
+}

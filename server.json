@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.workers.g7rgjskkw6.heartwood-agentscan/heartwood-agentscan",
+  "title": "agent-scan",
+  "description": "Free static security scan of agent skills/scripts: prompt injection, droppers, pipe-to-shell, IOCs.",
+  "repository": {
+    "url": "https://github.com/heart100313-glitch/agent-scan",
+    "source": "github"
+  },
+  "version": "1.54.2",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://heartwood-agentscan.g7rgjskkw6.workers.dev/mcp"
+    }
+  ]
+}
